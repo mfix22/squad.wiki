@@ -1,3 +1,4 @@
 Welcome to the squad wiki!
 
-Pages
+**Pages**
+- [Competitors](competitors.md)
