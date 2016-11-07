@@ -26,7 +26,37 @@
 
 ## Plugs
 - Implement interface which takes and returns Conn
-- Can be Module or :atom
+    - `conn` is always the first argument and return value
+    - `init/1`
+    - `call/2`
+- Just a collection of functions
+- Two ways to call: whole Module and individual function
+    - Module: `plug Plug.Logger`
+    - Function: `plux :protect_from_forgery`
+
+## Repos
+- Implementation of interface?
+    - `all/1`
+    - `get/2`
+    - `get_by/2`
+
+## Connection Objects (`conn`)
+- Request fields, example value
+    - host "site.com"
+    - method "GET" "POST"
+    - path_info ["admin","users"]
+    - req_headers [{"content-type","text/plain"}]
+    - scheme :https
+    - Fetchable fields (lazy-loading)
+        - cookies
+        - params
+- Processing fields
+    - assigns (user-defined map)
+    - halted (if true pipeline will end)
+    - state :sent
+- Response fields
+    - adapter
+    - private
 
 ## Connection Pipeline
 
